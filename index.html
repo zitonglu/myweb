@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>网站备案页面</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                   "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+      background: #f5f7fa;
+      color: #2c3e50;
+      line-height: 1.8;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 560px;
+      background: #ffffff;
+      border: 1px solid #e4e8ed;
+      border-radius: 10px;
+      padding: 56px 40px;
+      text-align: center;
+    }
+
+    .card h1 {
+      font-size: 26px;
+      font-weight: 500;
+      color: #1f2d3d;
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+    }
+
+    .card p {
+      font-size: 15px;
+      color: #5a6c7d;
+      margin-bottom: 12px;
+    }
+
+    .card .status {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 8px 20px;
+      border: 1px solid #d3dce6;
+      border-radius: 20px;
+      font-size: 13px;
+      color: #7a8b9c;
+      background: #fafbfc;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 24px 20px 32px;
+      font-size: 13px;
+      color: #8a99a8;
+    }
+
+    .footer a {
+      color: #8a99a8;
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      color: #5a6c7d;
+      text-decoration: underline;
+    }
+
+    .footer .divider {
+      margin: 0 10px;
+      color: #d3dce6;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 40px 24px;
+      }
+      .card h1 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="main">
+    <div class="card">
+      <!-- 网站名称：如需修改，直接改下面 h1 中的文字 -->
+      <h1>解旭东的个人网站</h1>
+      <p>本网站正在建设中，敬请期待。</p>
+      <p>网站相关内容正在筹备中，感谢您的关注。</p>
+      <span class="status">网站建设中</span>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <!--
+      当前状态：尚未提交备案申请，因此不显示任何备案号。
+      注意：备案号必须在备案通过、拿到真实号码后才能展示，
+            切勿填写虚假或占位号码，否则可能被驳回申请。
+
+      备案通过后再添加下面这段代码（去掉注释），并替换成你的真实号码：
+      <a href="https://beian.miit.gov.cn/" target="_blank" rel="nofollow">京ICP备12345678号-1</a>
+
+      格式：省份简称 + ICP备 + 8位数字 + 号 - 网站序号
+      备案号必须保留指向 https://beian.miit.gov.cn/ 的链接。
+    -->
+    <span>网站建设中 · 敬请期待</span>
+
+    <!--
+      公安备案（可选）：如后续已办理，取消下面注释并填写真实号码。
+      <span class="divider">|</span>
+      <a href="https://www.beian.gov.cn/" target="_blank" rel="nofollow">XX公网安备 XXXXXXXXXXXXXX号</a>
+    -->
+  </footer>
+
+</body>
+</html>
